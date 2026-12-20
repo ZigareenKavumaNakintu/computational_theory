@@ -61,7 +61,7 @@ Open `problems.ipynb` and click **Run All**. Run all cells sequentially to repro
 The notebook can be run locally on the user's machine according to the operating system. The steps are as follows:
 
 ##### Prerequisites
-In order to run to run "problems.ipynb" you can need:
+To run "problems.ipynb" you need:
 - [Python 3.14](https://www.python.org/downloads/)
 - [Git](https://git-scm.com/install/)
 - Jupyter Notebook
