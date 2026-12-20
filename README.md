@@ -5,40 +5,132 @@ This repository contains the learning outcomes and knowledge obtained from the C
 
 The purpose of this repository is to demonstrate the application of computational theory through problem-solving and Python implementations.
 
-## Problems
-Problems are contained in **problems.ipynb**. Each problem includes an explanation of the task, the approach to solve it and relevant python implementation, illustrations(flow charts) and the resulting outputs.
+## Learning Objectives and Skills Demonstrated
+This notebook demonstrates the following:
+- An exploration and implementation of the SHA-256 hashing algorithm.
+- An understanding of data representation, bitwise operations and fundamental cryptographic principles.
+- The application of theoretical concepts to computational problem-solving.
 
+It also develops technical skills in Python, NumPy, modular programming and the implementation of cryptographic standards.
+
+## Assessment Problems
+Problems are contained in **problems.ipynb**. Each problem includes an explanation of the task, the approach to solve it and relevant Python implementation, illustrations (flow charts) and the resulting outputs.
+
+## Repository Structure
+```text
+computational_theory/
+├── img/                     # images folder for illustrations used in the notebook
+├── .gitignore               # Files excluded from version control
+├── AGENTS.md                # File that provides operational context for AI
+├── problems.ipynb           # Assessment problems and solutions
+├── README.md                # Project documentation
+└── requirements.txt         # Required Python packages
+```
 
 ## Getting Started 
+The repository can be accessed and run on various environments depending on the user.
 
 ### Dependencies
 The following are required to run the project:
 - Python 3.14 or later
-- Jupyter NotebookS
+- Jupyter Notebook
 - The Python packages listed in `requirements.txt`
 
-### Installing 
-- Make sure you have python installed.
-- Clone the repository
+#### Python Compatibility
+The notebook has been developed and tested using Python 3.14.  The Python versions could vary for different users and for consistent reproducible results, version `3.14` is recommended.
 
+Python can be downloaded from the [Official Python Website](https://www.python.org/downloads/)
 
-### Running the Notebook 
-In order to run to run 'problems.ipynb' you can follow these steps:
-1. Clone the repository: 
+### Running the Notebook
+The notebook can be run in multiple ways to allow flexibility with different users:
 
-    `git clone https://github.com/ZigareenKavumaNakintu/computational_theory.git`
+#### Option 1: Google Colab (Online)
+Google Colab is a hosted Jupyter Notebook service from Google that lets a user write and run code in the browser with zero local setup.
 
-2. Navigate to the project directory: 
+[Open in Colab](https://colab.research.google.com/github/ZigareenKavumaNakintu/computational_theory/blob/main/problems.ipynb)
 
-    `cd computational_theory`
+Install the required dependencies in a Colab code cell if the link is not enough:
+```python
+!git clone https://github.com/ZigareenKavumaNakintu/computational_theory.git
+%cd computational_theory
+%pip install -r requirements.txt
+```
+Open `problems.ipynb` and click **Run All**. Run all cells sequentially to reproduce the correct results.
 
-3. Install the required Python packages:
+#### Option 2: Running Locally
+The notebook can be run locally on the user's machine according to the operating system. The steps are as follows:
 
-    `pip install -r requirements.txt`
+##### Prerequisites
+In order to run to run "problems.ipynb" you can need:
+- [Python 3.14](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/install/)
+- Jupyter Notebook
 
-4. To run the notebook: 
+##### Windows (PowerShell)
 
-    `jupyter notebook problems.ipynb`
+Open PowerShell and execute the following commands:
+
+```powershell
+# Clone the repository
+git clone https://github.com/ZigareenKavumaNakintu/computational_theory.git
+cd computational_theory
+
+# Create and activate a virtual environment
+py -3.14 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+# Install project dependencies
+python -m pip install -r requirements.txt
+
+# Launch the notebook
+jupyter notebook problems.ipynb
+```
+
+##### macOS and Linux (Terminal)
+
+Open a terminal and execute the following commands:
+
+```bash
+# Clone the repository
+git clone https://github.com/ZigareenKavumaNakintu/computational_theory.git
+cd computational_theory
+
+# Create and activate a virtual environment
+python3.14 -m venv .venv
+source .venv/bin/activate
+
+# Install project dependencies
+python -m pip install -r requirements.txt
+
+# Launch the notebook
+jupyter notebook problems.ipynb
+```
+Open `problems.ipynb`, select the `.venv` Python kernel and click **Run All**. Run all cells sequentially to reproduce the correct results.
+
+#### Option 3: Running Locally — Visual Studio Code
+
+- Install [Visual Studio Code](https://code.visualstudio.com/).
+- Install the Microsoft Python and Jupyter extensions in the IDE.
+- Follow the local environment setup instructions for your operating system, excluding the notebook launch command.
+
+Open the project directory in VS Code:
+
+```bash
+code .
+```
+
+Open `problems.ipynb`, select the `.venv` Python kernel and click **Run All**. Run all cells sequentially to reproduce the correct results.
+
+## Author and Maintainer
+This project was developed and is maintained by Zigareen Nakintu KAVUMA as part of Project work of Computational Theory Module.
+
+**GitHub:** [ZigareenKavumaNakintu](https://github.com/ZigareenKavumaNakintu)
+
+## Technologies used
+- Python
+- Jupyter Notebook
+- SHA-256
+- NumPy
 
 ## Guidance
 
