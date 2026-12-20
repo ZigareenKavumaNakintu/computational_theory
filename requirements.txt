@@ -8,5 +8,3 @@ jupyterlab
 notebook
 # Numerical arrays.
 numpy
-# Testing.
-pytest
